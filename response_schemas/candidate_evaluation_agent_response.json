@@ -1,0 +1,74 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "699dcdcc8ad1298add4e5607",
+  "description": "Generates tailored screening assessment questions and evaluates responses with suitability scores.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "assessment_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "type": "string",
+        "difficulty": "string"
+      }
+    ],
+    "evaluation_results": [
+      {
+        "question_number": "number",
+        "relevance_score": "number",
+        "depth_score": "number",
+        "accuracy_score": "number",
+        "communication_score": "number",
+        "total_score": "number",
+        "feedback": "string"
+      }
+    ],
+    "overall_suitability_score": "number",
+    "top_strengths": [
+      "string"
+    ],
+    "critical_gaps": [
+      "string"
+    ],
+    "recommendation": "string",
+    "follow_up_areas": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "assessment_questions": [
+      {
+        "question_number": 0,
+        "question": "sample string",
+        "type": "sample string",
+        "difficulty": "sample string"
+      }
+    ],
+    "evaluation_results": [
+      {
+        "question_number": 0,
+        "relevance_score": 0,
+        "depth_score": 0,
+        "accuracy_score": 0,
+        "communication_score": 0,
+        "total_score": 0,
+        "feedback": "sample string"
+      }
+    ],
+    "overall_suitability_score": 0,
+    "top_strengths": [
+      "sample string"
+    ],
+    "critical_gaps": [
+      "sample string"
+    ],
+    "recommendation": "sample string",
+    "follow_up_areas": [
+      "sample string"
+    ]
+  }
+}

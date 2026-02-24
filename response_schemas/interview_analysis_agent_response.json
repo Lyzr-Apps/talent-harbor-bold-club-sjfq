@@ -1,0 +1,68 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "699dcdfd2324bf32f83b5e2c",
+  "description": "Analyzes interview transcripts/notes and compiles structured, unbiased evaluation reports with competency scores and recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "competency_scores": {
+      "technical_skills": "number",
+      "problem_solving": "number",
+      "communication": "number",
+      "culture_fit": "number",
+      "leadership_potential": "number",
+      "domain_knowledge": "number"
+    },
+    "overall_score": "number",
+    "strengths": [
+      {
+        "area": "string",
+        "evidence": "string"
+      }
+    ],
+    "red_flags": [
+      {
+        "concern": "string",
+        "evidence": "string"
+      }
+    ],
+    "recommendation": "string",
+    "confidence_level": "string",
+    "follow_up_questions": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "competency_scores": {
+      "technical_skills": 0,
+      "problem_solving": 0,
+      "communication": 0,
+      "culture_fit": 0,
+      "leadership_potential": 0,
+      "domain_knowledge": 0
+    },
+    "overall_score": 0,
+    "strengths": [
+      {
+        "area": "sample string",
+        "evidence": "sample string"
+      }
+    ],
+    "red_flags": [
+      {
+        "concern": "sample string",
+        "evidence": "sample string"
+      }
+    ],
+    "recommendation": "sample string",
+    "confidence_level": "sample string",
+    "follow_up_questions": [
+      "sample string"
+    ],
+    "summary": "sample string"
+  }
+}

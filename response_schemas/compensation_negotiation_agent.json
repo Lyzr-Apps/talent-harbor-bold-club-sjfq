@@ -1,0 +1,36 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699dce0e2324bf32f83b5e30",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "candidate_name": "string",
+    "market_benchmark": {
+      "role": "string",
+      "location": "string",
+      "market_low": "number",
+      "market_median": "number",
+      "market_high": "number",
+      "data_sources": ["string"]
+    },
+    "offer_recommendation": {
+      "base_salary": "number",
+      "equity_value": "string",
+      "signing_bonus": "number",
+      "benefits_summary": "string",
+      "total_compensation": "number",
+      "reasoning": "string"
+    },
+    "counter_offer_strategies": {
+      "type": "array",
+      "items": {
+        "scenario": "string",
+        "strategy": "string",
+        "talking_points": ["string"]
+      }
+    },
+    "budget_assessment": "string",
+    "negotiation_summary": "string"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Pipeline Tracker Agent",
+  "agent_id": "699dce2491aff1b6cbdfec7c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "report_date": "string",
+    "total_open_roles": "number",
+    "total_candidates": "number",
+    "pipeline_summary": {
+      "type": "array",
+      "items": {
+        "role_title": "string",
+        "department": "string",
+        "days_open": "number",
+        "candidates_sourced": "number",
+        "candidates_matched": "number",
+        "candidates_evaluated": "number",
+        "candidates_scheduled": "number",
+        "candidates_interviewed": "number",
+        "candidates_negotiating": "number",
+        "candidates_offered": "number",
+        "bottleneck_stage": "string",
+        "status": "string"
+      }
+    },
+    "key_metrics": {
+      "avg_time_to_fill": "number",
+      "pipeline_velocity": "string",
+      "conversion_rate": "string",
+      "urgent_roles": "number"
+    },
+    "urgent_items": ["string"],
+    "recommendations": ["string"],
+    "email_status": "string"
+  }
+}

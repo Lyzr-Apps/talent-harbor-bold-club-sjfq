@@ -1,0 +1,72 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699dce0e2324bf32f83b5e30",
+  "description": "Manages salary discussions within budget constraints, generates offer recommendations and counter-offer strategies based on market data.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "market_benchmark": {
+      "role": "string",
+      "location": "string",
+      "market_low": "number",
+      "market_median": "number",
+      "market_high": "number",
+      "data_sources": [
+        "string"
+      ]
+    },
+    "offer_recommendation": {
+      "base_salary": "number",
+      "equity_value": "string",
+      "signing_bonus": "number",
+      "benefits_summary": "string",
+      "total_compensation": "number",
+      "reasoning": "string"
+    },
+    "counter_offer_strategies": [
+      {
+        "scenario": "string",
+        "strategy": "string",
+        "talking_points": [
+          "string"
+        ]
+      }
+    ],
+    "budget_assessment": "string",
+    "negotiation_summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "market_benchmark": {
+      "role": "sample string",
+      "location": "sample string",
+      "market_low": 0,
+      "market_median": 0,
+      "market_high": 0,
+      "data_sources": [
+        "sample string"
+      ]
+    },
+    "offer_recommendation": {
+      "base_salary": 0,
+      "equity_value": "sample string",
+      "signing_bonus": 0,
+      "benefits_summary": "sample string",
+      "total_compensation": 0,
+      "reasoning": "sample string"
+    },
+    "counter_offer_strategies": [
+      {
+        "scenario": "sample string",
+        "strategy": "sample string",
+        "talking_points": [
+          "sample string"
+        ]
+      }
+    ],
+    "budget_assessment": "sample string",
+    "negotiation_summary": "sample string"
+  }
+}

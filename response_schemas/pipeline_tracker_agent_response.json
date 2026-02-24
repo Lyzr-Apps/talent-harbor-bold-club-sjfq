@@ -1,0 +1,76 @@
+{
+  "agent_name": "Pipeline Tracker Agent",
+  "agent_id": "699dce2491aff1b6cbdfec7c",
+  "description": "Compiles daily pipeline health summaries across all open roles and sends digest email to TA team via Gmail.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_date": "string",
+    "total_open_roles": "number",
+    "total_candidates": "number",
+    "pipeline_summary": [
+      {
+        "role_title": "string",
+        "department": "string",
+        "days_open": "number",
+        "candidates_sourced": "number",
+        "candidates_matched": "number",
+        "candidates_evaluated": "number",
+        "candidates_scheduled": "number",
+        "candidates_interviewed": "number",
+        "candidates_negotiating": "number",
+        "candidates_offered": "number",
+        "bottleneck_stage": "string",
+        "status": "string"
+      }
+    ],
+    "key_metrics": {
+      "avg_time_to_fill": "number",
+      "pipeline_velocity": "string",
+      "conversion_rate": "string",
+      "urgent_roles": "number"
+    },
+    "urgent_items": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "email_status": "string"
+  },
+  "example_response": {
+    "report_date": "sample string",
+    "total_open_roles": 0,
+    "total_candidates": 0,
+    "pipeline_summary": [
+      {
+        "role_title": "sample string",
+        "department": "sample string",
+        "days_open": 0,
+        "candidates_sourced": 0,
+        "candidates_matched": 0,
+        "candidates_evaluated": 0,
+        "candidates_scheduled": 0,
+        "candidates_interviewed": 0,
+        "candidates_negotiating": 0,
+        "candidates_offered": 0,
+        "bottleneck_stage": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "key_metrics": {
+      "avg_time_to_fill": 0,
+      "pipeline_velocity": "sample string",
+      "conversion_rate": "sample string",
+      "urgent_roles": 0
+    },
+    "urgent_items": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "email_status": "sample string"
+  }
+}

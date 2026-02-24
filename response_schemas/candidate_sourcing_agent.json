@@ -1,0 +1,26 @@
+{
+  "agent_name": "Candidate Sourcing Agent",
+  "agent_id": "699dcdaec546a473136807d6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "candidates": {
+      "type": "array",
+      "items": {
+        "name": "string",
+        "current_role": "string",
+        "company": "string",
+        "key_skills": ["string"],
+        "years_experience": "number",
+        "source_platform": "string",
+        "relevance_score": "number",
+        "relevance_reasoning": "string",
+        "contact_info": "string",
+        "concerns": "string"
+      }
+    },
+    "summary": "string",
+    "total_found": "number"
+  }
+}

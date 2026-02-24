@@ -1,0 +1,50 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "699dcdbd7790d643a816a4f0",
+  "description": "Uses semantic matching to rank sourced candidates against open role requirements with balanced matching philosophy.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "name": "string",
+        "overall_score": "number",
+        "core_match": "number",
+        "adjacent_potential": "number",
+        "experience_fit": "number",
+        "strengths": [
+          "string"
+        ],
+        "gaps": [
+          "string"
+        ],
+        "ranking_reasoning": "string",
+        "high_potential_flag": "boolean"
+      }
+    ],
+    "matching_summary": "string",
+    "methodology_note": "string"
+  },
+  "example_response": {
+    "ranked_candidates": [
+      {
+        "name": "sample string",
+        "overall_score": 0,
+        "core_match": 0,
+        "adjacent_potential": 0,
+        "experience_fit": 0,
+        "strengths": [
+          "sample string"
+        ],
+        "gaps": [
+          "sample string"
+        ],
+        "ranking_reasoning": "sample string",
+        "high_potential_flag": false
+      }
+    ],
+    "matching_summary": "sample string",
+    "methodology_note": "sample string"
+  }
+}

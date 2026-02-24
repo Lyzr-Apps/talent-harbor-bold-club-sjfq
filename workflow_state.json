@@ -1,0 +1,49 @@
+{
+  "agents": {
+    "candidate_sourcing_agent": {
+      "agent_id": "699dcdaec546a473136807d6",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "candidate_matching_agent": {
+      "agent_id": "699dcdbd7790d643a816a4f0",
+      "provider": "openai",
+      "model": "gpt-5.2"
+    },
+    "candidate_evaluation_agent": {
+      "agent_id": "699dcdcc8ad1298add4e5607",
+      "provider": "openai",
+      "model": "gpt-5.2"
+    },
+    "interview_scheduler_agent": {
+      "agent_id": "699dcded91aff1b6cbdfec72",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GOOGLECALENDAR"]
+    },
+    "interview_analysis_agent": {
+      "agent_id": "699dcdfd2324bf32f83b5e2c",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "compensation_negotiation_agent": {
+      "agent_id": "699dce0e2324bf32f83b5e30",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "pipeline_tracker_agent": {
+      "agent_id": "699dce2491aff1b6cbdfec7c",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL"]
+    }
+  },
+  "schedules": {
+    "pipeline_tracker_schedule": {
+      "schedule_id": "699dce29399dfadeac391ba1",
+      "cron": "0 8 * * *",
+      "timezone": "America/New_York",
+      "is_active": false
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "699dcdbd7790d643a816a4f0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "ranked_candidates": {
+      "type": "array",
+      "items": {
+        "name": "string",
+        "overall_score": "number",
+        "core_match": "number",
+        "adjacent_potential": "number",
+        "experience_fit": "number",
+        "strengths": ["string"],
+        "gaps": ["string"],
+        "ranking_reasoning": "string",
+        "high_potential_flag": "boolean"
+      }
+    },
+    "matching_summary": "string",
+    "methodology_note": "string"
+  }
+}

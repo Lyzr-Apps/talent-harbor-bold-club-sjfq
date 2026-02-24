@@ -1,0 +1,29 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "699dcded91aff1b6cbdfec72",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "scheduling_status": "string",
+    "proposed_slots": {
+      "type": "array",
+      "items": {
+        "slot_number": "number",
+        "date": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "reasoning": "string"
+      }
+    },
+    "created_event": {
+      "event_id": "string",
+      "title": "string",
+      "date": "string",
+      "time": "string",
+      "attendees": ["string"],
+      "calendar_link": "string"
+    },
+    "message": "string"
+  }
+}
